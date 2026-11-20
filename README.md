@@ -46,4 +46,4 @@ assets/                 billeder og ikoner (fashion show, event, logo)
 - Anbefalinger er et statisk eksempel baseret på kundens yndlingskategori
 - Produkterne kommer fra et test-API. I en rigtig version ville brandet levere sin egen kollektion
 - Chatten har ikke svar fra Fashion Advisoren, da der endnu ikke er et Fashion Advisor-interface
-- Databasen kører i test mode uden sikkerhedsregler
+- Databasen kører i test mode 
