@@ -19,7 +19,7 @@ Allure er en prototype af en mobilapplikation bygget i React Native (Expo), der 
 5. Scan QR-koden med Expo Go-appen på din telefon
 
 ## Demovideo
-Link til demovideo: `INDSÆT LINK`
+Link til demovideo: `https://github.com/CorneliaLL/allure/issues/1#issue-6512564347`
 
 ## Teknologier
 - React Native / Expo
