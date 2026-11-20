@@ -38,6 +38,7 @@ components/             genbrugelige komponenter (knap, produktkort, bookingræk
 data/const.js           statiske data (kunde, nyheder, arrangementer, Fashion Advisors, chats)
 database/firebase.js    forbindelse til Firebase
 styles/GlobalStyles.js  al styling og alle farver samlet ét sted
+assets/                 billeder og ikoner (fashion show, event, logo)
 ```
 
 ## Begrænsninger (prototype)
